@@ -4,7 +4,7 @@
 
 It adds one new interaction step, `RunCommand`, that you drop into any item or block your asset pack defines. Give a sword a 20% chance to run a command on hit, have a meal hand out a bonus item, or let a block warp players who hold a permission. One jar, with no other mods needed.
 
-It's a tool for server owners and pack authors, built for Hytale Update 7 (0.7.x). A server still on Update 6 stays on 1.1.0.
+It's a tool for server owners and pack authors, built for Hytale Update 8 (0.8.x). It won't load on Update 7, so a server still on Update 7 stays on 1.1.1.
 
 **Source & full docs:** [github.com/arfemia/hytale-command-interactions](https://github.com/arfemia/hytale-command-interactions)
 
