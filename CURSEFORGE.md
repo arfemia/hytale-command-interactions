@@ -53,7 +53,7 @@ Your pack needs `"IncludesAssetPack": true` in its `manifest.json`, like any pac
 - A miss never breaks anything. A failed chance roll, a cooldown or a missing permission skips the step quietly, and the swing or the meal goes on as normal. So does a command whose placeholder can't be filled, like `{target}` when you hit a mob.
 - An unset permission node means no, even for OPs. Grant the node.
 - With `RunAs: "Server"`, a command's output and errors go to the server console, not to the player.
-- On Update 7, a held item's `Ability2` and `Ability3` go to your runes, so a `RunCommand` step there never runs. Put it on `Primary` or `Secondary`.
+- On Update 8, as on Update 7, a held item's `Ability2` and `Ability3` go to your runes, so a `RunCommand` step there never runs. Put it on `Primary` or `Secondary`.
 - A placed block runs your step when pressed if its `BlockType.Interactions.Use` names the interaction.
 
 The [README](https://github.com/arfemia/hytale-command-interactions/blob/main/README.md) has the full field reference, more examples (a proc on a vanilla weapon among them) and troubleshooting.

@@ -42,9 +42,10 @@ accepts a step (an inline `{"Type": "...", ...}` object or a string ref to anoth
 asset). Your pack needs `"IncludesAssetPack": true` in its `manifest.json` for the engine to load
 its JSON content at all; that requirement is native to Hytale packs, not something this mod adds.
 
-**Two slots never fire from a held item on Update 7.** While an item is in your hand, Hytale 0.7
-sends the `Ability2` and `Ability3` inputs to your slotted abilities (the runes) instead of to that
-item, so a `RunCommand` step on a held item's own `Ability2` or `Ability3` interaction never runs.
+**Two slots never fire from a held item on Update 8.** While an item is in your hand, Hytale 0.8
+(like 0.7 before it) sends the `Ability2` and `Ability3` inputs to your slotted abilities (the
+runes) instead of to that item, so a `RunCommand` step on a held item's own `Ability2` or `Ability3`
+interaction never runs.
 `Primary`, `Secondary`, `Ability1`, `Ability4` (H by default, and players can rebind it) and `Pick`
 (middle mouse) still run the held item's own interactions. One exception: a player's MMO Skill Tree
 ability slot can take over an input, and then that player's held item does not get it. By default
@@ -150,13 +151,13 @@ player's chat. If you need player-visible feedback from the command itself, use 
 instead (subject to the player's own permissions), or have the command explicitly message the
 player.
 
-**A step on a held item's `Ability2` or `Ability3` never fires on Update 7.** This is not a gate
-miss, so there is no log line either: the game never runs that interaction. On 0.7 servers those two
-inputs go to your slotted abilities whenever an item is in your hand. Move the step to the item's
-`Primary` or `Secondary` interaction. `Ability1`, `Ability4` and `Pick` also work, except for a
-player whose MMO Skill Tree ability slot is set to that input: the MMO takes it first, so the item's
-step does not run for that player (by default the MMO uses `Ability4` and `Pick`; the schema
-reference lists the exceptions).
+**A step on a held item's `Ability2` or `Ability3` never fires on Update 8.** This is not a gate
+miss, so there is no log line either: the game never runs that interaction. On 0.8 servers, as on
+0.7, those two inputs go to your slotted abilities whenever an item is in your hand. Move the step
+to the item's `Primary` or `Secondary` interaction. `Ability1`, `Ability4` and `Pick` also work,
+except for a player whose MMO Skill Tree ability slot is set to that input: the MMO takes it first,
+so the item's step does not run for that player (by default the MMO uses `Ability4` and `Pick`; the
+schema reference lists the exceptions).
 
 ## Worked examples
 
